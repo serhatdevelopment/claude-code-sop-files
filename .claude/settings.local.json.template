@@ -1,0 +1,31 @@
+{
+  "_comment_1": "This file is a TEMPLATE. Copy to .claude/settings.local.json (gitignored) and edit.",
+  "_comment_2": "settings.local.json merges over .claude/settings.json. Use it for personal overrides only.",
+  "_comment_3": "Examples below: re-enabling AWS for someone with a personal sandbox account, or a different model.",
+
+  "permissions": {
+    "allow": [
+
+      "_example_aws": "Uncomment to allow AWS reads against your sandbox account.",
+      "_": "Bash(aws s3 ls:*)",
+      "__": "Bash(aws sts get-caller-identity)",
+      "___": "Bash(aws ec2 describe-instances:*)",
+
+      "_example_psql": "Uncomment to allow psql against your local DB only.",
+      "____": "Bash(psql -h localhost:*)",
+      "_____": "Bash(psql postgresql://localhost:*)"
+    ],
+    "deny": [
+      "_keep_global_denies": "Project-level denies always apply; you can ADD more here but cannot remove."
+    ]
+  },
+
+  "_example_model_override": "Uncomment to override the project's default model for your sessions only.",
+  "_model": "claude-sonnet-4-6",
+
+  "_example_env": "Uncomment to inject env vars into Claude's tool execution environment.",
+  "_env": {
+    "OCTO_API_BASE_URL": "http://127.0.0.1:58889/api",
+    "AWS_PROFILE": "my-sandbox"
+  }
+}

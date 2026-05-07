@@ -1,0 +1,17 @@
+# Claude — local-only files (never check these in)
+.claude/settings.local.json
+CLAUDE.local.md
+.claude/session.log
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.idea/
+.vscode/
+*.swp
+
+# When you copy these templates into a real project, the project's
+# own .gitignore will cover its build artifacts. This .gitignore
+# only protects the templates themselves.
